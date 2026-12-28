@@ -66,6 +66,45 @@
                         <article class="project-card">
                             <div class="project-meta">Hardware · Sensors · Embedded Systems</div>
                             <h3>Sensor-Assisted Wheelchair</h3>
+                            <figure class="project-media">
+                                <img
+                                    id="wheelchair-img"
+                                    src="assets/images/wheelchair-active.jpg"
+                                    alt="Wheelchair prototype — State 1/3: System Activated (green LCD backlight)"
+                                    loading="lazy"
+                                />
+                                <figcaption id="wheelchair-caption">
+                                    State 1/3: System Activated (green LCD backlight)
+                                </figcaption>
+                                </figure>
+
+                                <div class="state-switcher" role="group" aria-label="Prototype LCD states">
+                                <button
+                                    type="button"
+                                    class="state-btn is-active"
+                                    aria-pressed="true"
+                                    data-img="assets/images/wheelchair-active.jpg"
+                                    data-caption="State 1/3: System Activated (green LCD backlight)"
+                                >
+                                    Activated
+                                </button>
+                                <button
+                                    type="button"
+                                    class="state-btn"
+                                    data-img="assets/images/wheelchair-warning.jpg"
+                                    data-caption="State 2/3: Warning — Press button acknowledgment prompt"
+                                >
+                                    Warning
+                                </button>
+                                <button
+                                    type="button"
+                                    class="state-btn"
+                                    data-img="assets/images/wheelchair-stop.jpg"
+                                    data-caption="State 3/3: Emergency Stop (red LCD backlight)"
+                                >
+                                    Stop
+                                </button>
+                                </div>
                             <p class="project-desc">
                                 A wheelchair prototype/concept integrating environmental sensors to improve
                                 spatial awareness, obstacle detection, and navigation support.
